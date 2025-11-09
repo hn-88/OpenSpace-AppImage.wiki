@@ -1,0 +1,10 @@
+# OpenSpace binaries
+This repository started as a place to create AppImages for [OpenSpace](https://github.com/OpenSpace/OpenSpace) using GitHub workflows. It gradually expanded to include .deb files as well as daily Windows builds. If Mac builds can also be implemented with minimal patching, we can try to include Mac builds as well. 
+
+OpenSpace documentation is at https://docs.openspaceproject.com/
+
+Documentation specific to AppImages and Deb files can be found below.
+
+OpenSpace AppImage documentation (TBD)
+
+OpenSpace deb documentation (TBD)
