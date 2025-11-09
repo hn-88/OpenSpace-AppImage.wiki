@@ -3,8 +3,8 @@ This repository started as a place to create AppImages for [OpenSpace](https://g
 
 OpenSpace documentation is at https://docs.openspaceproject.com/
 
-Documentation specific to AppImages and Deb files can be found below.
+Documentation specific to AppImages and Deb files can be found by following the links below.
 
-OpenSpace AppImage documentation (TBD)
+[OpenSpace AppImage documentation](https://github.com/hn-88/OpenSpace-AppImage/wiki/OpenSpace-AppImage%E2%80%90specific-documentation)
 
 OpenSpace deb documentation (TBD)
