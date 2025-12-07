@@ -22,11 +22,10 @@ ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y \
     glew-utils libpng-dev freeglut3-dev git libxrandr-dev \
     libxinerama-dev xorg-dev libxcursor-dev libcurl4-openssl-dev \
-    libxi-dev libasound2-dev libgdal-dev libboost-dev \
+    libxi-dev libasound2-dev libgdal-dev libboost-all-dev \
     qt6-base-dev libmpv-dev libvulkan-dev \
     software-properties-common gcc g++ \
-    libasound2 libasound2-data libasound2-plugins \
-    cmake ninja-build
+    libasound2t64 cmake ninja-build
 
 # Set the working directory
 WORKDIR /openspace
