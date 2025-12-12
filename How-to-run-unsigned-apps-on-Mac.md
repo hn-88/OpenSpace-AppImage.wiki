@@ -1,6 +1,6 @@
 Copy-pasting from Mac user guide
 
-##Apple can’t check app for malicious software
+## Apple can’t check app for malicious software
 
 Using an app that can’t be checked for malicious software might harm your Mac or compromise your privacy.
 
@@ -10,7 +10,6 @@ However, if you choose, you can still open an app that isn’t allowed to open b
 
 On your Mac, choose Apple menu  > System Settings, then click Privacy & Security  in the sidebar. (You may need to scroll down.)
 
-[Open Privacy & Security settings for me](x-help-action://openPrefPane?bundleId=com.apple.settings.PrivacySecurity.extension)
 
 Go to Security, then click Open.
 
