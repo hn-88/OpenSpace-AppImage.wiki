@@ -11,7 +11,7 @@ However, if you choose, you can still open an app that isn’t allowed to open b
 On your Mac, choose Apple menu  > System Settings, then click Privacy & Security  in the sidebar. (You may need to scroll down.)
 
 
-Go to Security, then click Open.
+Go to Security (you may need to scroll down here, too), then click Open.
 
 Click Open Anyway.
 
