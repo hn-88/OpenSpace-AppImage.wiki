@@ -20,3 +20,7 @@ This button is available for about an hour after you try to open the app.
 Enter your login password, then click OK.
 
 The app is saved as an exception to your security settings, and you can open it in the future by double-clicking it, just as you can for any authorized app.
+
+## Additional file-read permissions for OpenSpace
+
+When starting OpenSpace for the first time, an additional pop-up asking for permissions to read and write files is presented. You would need to allow OpenSpace to do these actions also for OpenSpace to work.
