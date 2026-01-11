@@ -6,7 +6,13 @@ Please download and unzip the  zip file. Run the OpenSpace.app which is located 
 
 You may be asked to permit running this app from an unknown publisher - please see https://github.com/hn-88/OpenSpace-AppImage/wiki/How-to-run-unsigned-apps-on-Mac .
 
-Run using the terminal if you wish to see terminal messages, by changing the directory with cd into the bin directory, and then running `OpenSpace.app/Contents/MacOS/OpenSpace` from the terminal. 
+It is likely that immediately after allowing OpenSpace to run, double-clicking the app file may still not allow it to run. In that case, run it for the first time using the terminal. You can also run using the terminal if you wish to see diagnostic terminal messages. To run from the terminal, change the directory with cd into the bin directory, and then run `OpenSpace.app/Contents/MacOS/OpenSpace` from the terminal. For example,
+```
+cd Downloads
+cd OpenSpace-minimal-daily-mac
+cd bin
+OpenSpace.app/Contents/MacOS/OpenSpace
+``` 
 
 But please note the points at https://github.com/hn-88/OpenSpace-single-precision/wiki/3.-Accuracy-loss-tests  .  
 
