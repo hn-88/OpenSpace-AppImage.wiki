@@ -7,4 +7,4 @@ Documentation specific to AppImages and Deb files can be found by following the 
 
 [OpenSpace AppImage documentation](https://github.com/hn-88/OpenSpace-AppImage/wiki/OpenSpace-AppImage%E2%80%90specific-documentation)
 
-OpenSpace deb documentation (TBD)
+[OpenSpace deb documentation](https://github.com/hn-88/OpenSpace-AppImage/wiki/OpenSpace-deb%E2%80%90specific-documentation)
