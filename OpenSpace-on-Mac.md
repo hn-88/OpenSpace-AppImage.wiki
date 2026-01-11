@@ -2,7 +2,7 @@ OpenSpace documentation is at https://docs.openspaceproject.com/
 
 Some Mac-specific documentation is below. Currently this repository offers "minimal zip file" downloads for Mac. 
 
-Please download and unzip the  zip file. Run the OpenSpace.app which is located in the bin folder inside the OpenSpace folder. 
+Please download and unzip the  zip file. Run the OpenSpace.app which is located in the bin folder inside the OpenSpace folder, directly by double-clicking on it. 
 
 You may be asked to permit running this app from an unknown publisher - please see https://github.com/hn-88/OpenSpace-AppImage/wiki/How-to-run-unsigned-apps-on-Mac .
 
