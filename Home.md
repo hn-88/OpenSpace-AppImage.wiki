@@ -10,3 +10,5 @@ Documentation specific to AppImages / Deb files / Mac can be found by following 
 [OpenSpace deb documentation](https://github.com/hn-88/OpenSpace-AppImage/wiki/OpenSpace-deb%E2%80%90specific-documentation)
 
 [OpenSpace on Mac documentation](https://github.com/hn-88/OpenSpace-AppImage/wiki/OpenSpace-on-Mac)
+
+[OpenSpace "single-precision" on Windows - documentation](https://github.com/hn-88/OpenSpace-AppImage/wiki/OpenSpace-single-precision-Windows-build-documentation)
