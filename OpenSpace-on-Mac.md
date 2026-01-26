@@ -2,6 +2,14 @@ OpenSpace documentation is at https://docs.openspaceproject.com/
 
 Some Mac-specific documentation is below. Currently this repository offers "minimal zip file" downloads for Mac. 
 
+Please first install homebrew by seeing the instructions at https://brew.sh/
+
+Then install the OpenSpace dependencies by going to the terminal and entering
+```
+brew install glm glew boost freeimage mpv vulkan-headers vulkan-loader brotli gdal qt@6
+```
+
+
 Please download and unzip the  zip file. Run the OpenSpace.app which is located in the bin folder inside the OpenSpace folder, directly by double-clicking on it. 
 
 You will then be asked to permit running this app from an unknown publisher - please see https://github.com/hn-88/OpenSpace-AppImage/wiki/How-to-run-unsigned-apps-on-Mac .
@@ -16,11 +24,6 @@ OpenSpace.app/Contents/MacOS/OpenSpace
 It is possible that building (compiling) the app on your own computer may be required to allow the "double-click to run" functionality. It may be also possible that you can create a script which can run OpenSpace for you on double-clicking the script.
 
 An interactive script which allows you to build OpenSpace on your Mac is made available at https://github.com/hn-88/OpenSpace-AppImage/blob/main/MacOS-patches/download-patch-build-OpenSpace.sh
-
-It is possible that on your Mac, some of the dependencies may not be installed, in which case you may get errors about missing dylibs. In such cases, please [install homebrew](https://brew.sh/) and use the following command to install the OpenSpace dependencies - 
-```
-brew install glm glew boost freeimage mpv vulkan-headers vulkan-loader brotli gdal qt@6
-```
 
 Please note the points at https://github.com/hn-88/OpenSpace-single-precision/wiki/3.-Accuracy-loss-tests  .  
 
