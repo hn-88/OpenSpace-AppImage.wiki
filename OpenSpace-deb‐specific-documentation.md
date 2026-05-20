@@ -1,3 +1,5 @@
+****Please note****: ARM64 OpenSpace builds do not have the `molecule` module. Please see https://github.com/OpenSpace/OpenSpace/issues/3918
+
 Currently there are two separate .deb files for the x86_64 architecture, one for Ubuntu 22.04 LTS and distros based on that release, and another for Ubuntu 24.04 LTS and distros based on that release. They are not interchangeable.
 
 On installing this .deb file, you can run openspace by typing 'openspace' in a terminal window, or using the desktop integration.  `/usr/bin/openspace` contains a script which sets the user directory and other env variables, which you can change as desired. Please note all the issues at [the Deb issues filtered issues page](https://github.com/hn-88/OpenSpace-AppImage/issues?q=is%3Aissue%20state%3Aopen%20deb%20created%20with%20cpack).
