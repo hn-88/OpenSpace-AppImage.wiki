@@ -6,7 +6,7 @@ Please first install homebrew by seeing the instructions at https://brew.sh/
 
 Then install the OpenSpace dependencies by going to the terminal and entering
 ```
-brew install glm glew boost freeimage mpv vulkan-headers vulkan-loader brotli gdal qt@6
+brew install glm glew boost freeimage mpv vulkan-headers vulkan-loader brotli gdal@3.12.1 qt@6
 ```
 
 
