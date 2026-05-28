@@ -2,13 +2,24 @@ OpenSpace documentation is at https://docs.openspaceproject.com/
 
 Some AppImage-specific documentation is below.
 
+With the AppImage version 2, for OpenSpace version 0.22.0rc1 onwards, `QT_PLUGIN_PATH` need not be set before running the OpenSpace AppImage. Only `OPENSPACE_USER` needs to be set. This can be done, for example, by using a bash script to launch the AppImage like
+```
+#!/bin/bash -l
+if [ -z "$OPENSPACE_USER" ]; then
+    export OPENSPACE_USER="$HOME/OpenSpace/user"
+fi
+./OpenSpace*0.22*AppImage
+``` 
+
 > **_NOTE:_** Additionally, if using "single-precision" builds which have broader compatibility, 
 >
 > please note the points at https://github.com/hn-88/OpenSpace-single-precision/wiki/3.-Accuracy-loss-tests 
 >
 > and all the issues at https://github.com/hn-88/OpenSpace-single-precision/issues 
 
-**Please note** - OpenSpace attempts to download many GB of data depending on the profile selected on launch. If you wish to download a large part of the data as a single zip file download, please download the [OpenSpace-0.21.0.zip](https://data.openspaceproject.com/release/0.21.0/OpenSpace-0.21.0.zip) zip file from the Windows download and set the `OPENSPACE_SYNC` variable to point to the large `sync` directory (which would be the `user/sync` directory inside the downloaded unzipped directory). 
+**Please note** - OpenSpace attempts to download many GB of data depending on the profile selected on launch. If you wish to download a large part of the data as a single zip file download, please download the zip file from the [official Windows download](https://www.openspaceproject.com) and set the `OPENSPACE_SYNC` variable to point to the large `sync` directory (which would be the `user/sync` directory inside the downloaded unzipped directory). 
+
+### The documentation below is for older versions of the AppImage, OpenSpace versions 0.20 & 0.21
 
 Please set the environment variables `QT_PLUGIN_PATH`, `OPENSPACE_USER` and `OPENSPACE_GLOBEBROWSING` as mentioned at https://github.com/hn-88/OpenSpace-AppImage/releases/tag/0.20.1-1
 
