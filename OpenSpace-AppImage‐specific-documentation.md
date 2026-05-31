@@ -2,12 +2,10 @@ OpenSpace documentation is at https://docs.openspaceproject.com/
 
 Some AppImage-specific documentation is below.
 
-With the AppImage version 2, for OpenSpace version 0.22.0rc1 onwards, `QT_PLUGIN_PATH` need not be set before running the OpenSpace AppImage. Only `OPENSPACE_USER` needs to be set. This can be done, for example, by using a bash script to launch the AppImage like
+With the AppImage version 2, for OpenSpace version 0.22.0rc2 onwards, `OPENSPACE_USER` would be set to `$HOME/OpenSpace/user` automatically when starting up. If this needs to be overridden, or if `OPENSPACE_SYNC` or something similar needs to be set, the AppImage can be run from the terminal after exporting the suitable variables, like
 ```
-#!/bin/bash -l
-if [ -z "$OPENSPACE_USER" ]; then
-    export OPENSPACE_USER="$HOME/OpenSpace/user"
-fi
+export OPENSPACE_USER="/some/other/path/user"
+export OPENSPACE_SYNC="/some/other/path/sync"
 ./OpenSpace*0.22*AppImage
 ``` 
 
