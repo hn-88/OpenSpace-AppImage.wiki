@@ -77,3 +77,4 @@ OpenSpace -b -p empty
 (I) main                 Created successfully
 
 ```
+The VC++ runtime had been installed, and the machine restarted before trying OpenSpace again, but still the errors above were seen.
