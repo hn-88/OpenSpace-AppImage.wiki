@@ -7,7 +7,10 @@ A test of running the OpenSpace x86_64 build on Mac using UTM emulation did not 
 
 <img width="606" height="240" alt="Screenshot 2026-06-08 at 10 44 44 AM" src="https://github.com/user-attachments/assets/3b358142-cfe6-4efe-b8c7-53d3c06faad5" />
 
-which resulted in the error displayed below, after clicking 'START' on the launcher for the empty profile.
+which resulted in the error displayed below, on bypassing the launcher for the empty profile with the command
+```
+OpenSpace -b -p empty
+```
 ```
 (I) SGCT                 SGCT version: 4.0.0
 (D) SGCT                 Validating cluster configuration
