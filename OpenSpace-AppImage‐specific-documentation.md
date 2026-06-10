@@ -2,7 +2,7 @@ OpenSpace documentation is at https://docs.openspaceproject.com/
 
 Some AppImage-specific documentation is below.
 
-**_NOTE:_** The latest OpenSpace 0.22.x AppImages seem to be broken. They run on Ubuntu 22.04, but do not run on 24.04 - debugging is in progress.
+**_NOTE:_** The latest OpenSpace 0.22.x AppImages have two versions. The default version runs on Ubuntu 22.04 and similar distros which do not have `libstdc++` for GCC13 present in the distro, and bundles the higher version of `ld-linux` in order to run on Ubuntu 22.04 and similar. The version labelled ubuntu24.04 will run on newer distros, and this version does not bundle `ld-linux`.
 
 With the AppImage version 2, for OpenSpace version 0.22.0rc2 onwards, `OPENSPACE_USER` would be set to `$HOME/OpenSpace/user` automatically when starting up. If this needs to be overridden, or if `OPENSPACE_SYNC` or something similar needs to be set, the AppImage can be run from the terminal after exporting the suitable variables, like
 ```
