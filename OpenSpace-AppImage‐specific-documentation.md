@@ -2,7 +2,7 @@ OpenSpace documentation is at https://docs.openspaceproject.com/
 
 Some AppImage-specific documentation is below.
 
-**_NOTE:_** The latest OpenSpace 0.22.0+ AppImages have dropped support for Ubuntu 22.04 builds. 
+**_NOTE:_** The latest OpenSpace 0.22.0+ AppImages have dropped support for Ubuntu 22.04 builds. Separate TaskRunner AppImages have been made available, since TaskRunner is required for using the solarbrowsing module.
 
 OpenSpace 0.22.0rc AppImages have two versions. The default version runs on Ubuntu 22.04 and similar distros which do not have `libstdc++` for GCC13 present in the distro, and bundles the higher version of `ld-linux` in order to run on Ubuntu 22.04 and similar. The version labelled ubuntu24.04 will run on newer distros, and this version does not bundle `ld-linux`.
 
