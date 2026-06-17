@@ -3,7 +3,7 @@
 Additionally, OpenSpace 0.22 onwards require OpenGL 4.6+. When running OpenSpace with software emulated OpenGL via UTM on Apple silicon Macs, for example, as of April 2026, mesa would provide only OpenGL 4.5. Hence, OpenSpace would not run. The error message and workaround are mentioned at https://github.com/hn-88/OpenSpace-AppImage/issues/109
 
 ### Running the OpenSpace x86_64 build on Mac using UTM emulation
-A test of running the OpenSpace x86_64 build on Mac using UTM emulation did not work. The settings for the VM were as in the screenshot below,
+A test of running the OpenSpace x86_64 build on Mac using UTM emulation did not work. The settings for the Windows 10 VM were as in the screenshot below,
 
 <img width="606" height="240" alt="Screenshot 2026-06-08 at 10 44 44 AM" src="https://github.com/user-attachments/assets/3b358142-cfe6-4efe-b8c7-53d3c06faad5" />
 
