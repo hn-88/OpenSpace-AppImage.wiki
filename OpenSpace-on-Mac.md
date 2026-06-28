@@ -1,5 +1,7 @@
 OpenSpace documentation is at https://docs.openspaceproject.com/
 
+Running Windows and Linux builds of OpenSpace on Virtual Machines on MacOS - [some documentation is below](#running-openspace-on-vms-in-macos).
+
 Some Mac-specific documentation is below. Currently this repository offers "minimal zip file" downloads for Mac. Please note that OpenSpace and its dependencies will use quite a few GB of space. Just a bare minimum install may take up to 5 or 10 GB of space on your Macintosh HD main disk, and an additional 7 to 10 GB in the volume where you unzip the OpenSpace app if you use the default profile.
 
 Please first install homebrew by seeing the instructions at https://brew.sh/
@@ -36,4 +38,16 @@ cd OpenSpace-minimal-mac
 cd bin
 ./OpenSpace.app/Contents/MacOS/OpenSpace
 ```
+
+## Running OpenSpace on VMs in MacOS
+
+| Virtualizing software | Operating System | OpenSpace version tested | Frames per second | Brief howto and notes |
+|-----------------------|--------------------------|-------------------|-------------|
+| VMware Fusion 26H1    | Windows 11 ARM | 0.21.4 official Windows x64 build  | Default scene view 25 fps / 15 fps min  | Install VMware Tools and enable 3D acceleration. Atmosphere renders OK. |
+| VMware Fusion 26H1    | Windows 11 ARM | 0.22.0 official Windows x64 build  | Crashes due to memory allocation error unrelated to OpenGL. | Install VMware Tools and enable 3D acceleration. |
+| VMware Fusion 26H1    | Ubuntu 24.04 ARM | 0.22.0+ ARM Deb   | Default scene view 25 fps / 15 fps min. | Install open-vm-tools and enable 3D acceleration. |
+| UTM 4.7               | Ubuntu 24.04 ARM | 0.21.4 ARM Deb                   | Any asset with a globe crashes            | Use VirtIO GPU with VirGL. |
+| UTM 4.7               | Ubuntu 24.04 ARM | 0.22.0+ ARM Deb                   | 12 fps / 3 fps min            | Disable 3D acceleration and use Mesa software rendering `MESA_GL_VERSION_OVERRIDE=4.6 MESA_GLSL_VERSION_OVERRIDE=460  openspace`. Atmosphere renders OK, but Molecule module is not available. |
+
+
 
