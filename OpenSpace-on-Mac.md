@@ -8,7 +8,43 @@ Please first install homebrew by seeing the instructions at https://brew.sh/
 
 Then install the OpenSpace dependencies by going to the terminal and entering
 ```
-brew install glm glew boost freeimage mpv vulkan-headers vulkan-loader brotli gdal@3.12.1 qt@6
+brew install glm glew boost freeimage mpv vulkan-headers vulkan-loader brotli qt@6
+# We also need gdal 3.12.1, but the latest stable is > 3.13 so,
+# a possible workaround - suggested by Claude below.
+
+If 3.12.1 was previously published as the primary gdal package
+in Homebrew, the brew extract method is exactly what you should use.
+
+Here is how brew extract works: it searches Homebrew’s Git commit history for
+the exact point in time when gdal was at version 3.12.1. It then pulls that
+historical configuration file and places it into your local tap as gdal@3.12.1.
+
+How to do it:
+
+1. Create your local tap (you only need to do this once):
+
+brew tap-new $USER/local-tap
+
+2. Extract version 3.12.1 into your tap:
+
+brew extract --version=3.12.1 gdal $USER/local-tap
+
+3. Install the extracted formula:
+
+brew install gdal@3.12.1
+
+Two quick things to keep in mind:
+
+1.  Exact Version Match: brew extract requires the version to have existed in
+    Homebrew. If Homebrew skipped packaging 3.12.1 (for example, if they jumped
+    from 3.12.0 straight to 3.12.2), the command will return a "version not
+    found" error.
+2.  Building from Source: Extracted historical formulae do not have pre-compiled
+    "bottles" (binaries) available for download anymore. Running brew install
+    gdal@3.12.1 will compile GDAL from source on your machine, which will take a
+    few minutes.
+
+
 ```
 
 
