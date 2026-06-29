@@ -10,7 +10,7 @@ Then install the OpenSpace dependencies by going to the terminal and entering
 ```
 brew install glm glew boost freeimage mpv vulkan-headers vulkan-loader brotli qt@6
 # We also need gdal 3.12.1, but the latest stable is > 3.13 so,
-# a possible workaround - suggested by Claude below.
+# a possible workaround - suggested by Gemini below.
 
 If 3.12.1 was previously published as the primary gdal package
 in Homebrew, the brew extract method is exactly what you should use.
@@ -21,25 +21,36 @@ historical configuration file and places it into your local tap as gdal@3.12.1.
 
 How to do it:
 
-1. Create your local tap (you only need to do this once):
+Step 1: Force Homebrew to download the Git history Run this command. It might
+take a minute or two because it has to download the history of all Homebrew
+packages - more than 1 GB of data:
+
+brew tap --force homebrew/core
+
+Step 2: Verify the log works now Now that you have the history, try the log
+command again just to be sure:
+
+brew log --oneline gdal | grep "3.12.1"
+
+(If it returns some commit hashes like 
+brew log --oneline gdal | grep "3.12.1"
+0f41b1b8e28 gdal: update 3.12.1_4 bottle.
+e2326ef59af gdal: update 3.12.1_3 bottle.
+f31c5f95ac2 gdal: update 3.12.1_2 bottle.
+40dbc002033 gdal: update 3.12.1_1 bottle.
+504549d9c6c gdal: update 3.12.1 bottle.
+2d20d1f26fb gdal 3.12.1
+you are good to go!)
+
+Step 3: Create your tap and extract Now you can safely run the extraction
+process:
 
 brew tap-new $USER/local-tap
-
-2. Extract version 3.12.1 into your tap:
-
+# this has to be done only once
 brew extract --version=3.12.1 gdal $USER/local-tap
-
-3. Install the extracted formula:
-
 brew install gdal@3.12.1
 
-Two quick things to keep in mind:
-
-1.  Exact Version Match: brew extract requires the version to have existed in
-    Homebrew. If Homebrew skipped packaging 3.12.1 (for example, if they jumped
-    from 3.12.0 straight to 3.12.2), the command will return a "version not
-    found" error.
-2.  Building from Source: Extracted historical formulae do not have pre-compiled
+Keep in mind: Extracted historical formulae do not have pre-compiled
     "bottles" (binaries) available for download anymore. Running brew install
     gdal@3.12.1 will compile GDAL from source on your machine, which will take a
     few minutes.
