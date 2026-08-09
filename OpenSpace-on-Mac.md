@@ -4,9 +4,16 @@ Running Windows and Linux builds of OpenSpace on Virtual Machines on MacOS - [so
 
 Some Mac-specific documentation is below. Currently this repository offers "minimal zip file" downloads for Mac. Please note that OpenSpace and its dependencies will use quite a few GB of space. Just a bare minimum install may take up to 5 or 10 GB of space on your Macintosh HD main disk, and an additional 7 to 10 GB in the volume where you unzip the OpenSpace app if you use the default profile.
 
-Please first install homebrew by seeing the instructions at https://brew.sh/
+Please download and unzip the [zip file](https://github.com/hn-88/OpenSpace-AppImage/releases/download/daily-MacOS-app-single-precision/OpenSpace-AppleSilicon-mac.zip). 
 
-Then install the OpenSpace dependencies by going to the terminal and entering
+**NOTE:** Please do not drag the `OpenSpace.app` into the Applications folder as is common with other apps. OpenSpace.app needs to remain in the bin directory inside the OpenSpace directory where you unzipped it, where it can write other files like log files and sync data files.
+
+Run the `Start-OpenSpace.command` which is located in the bin folder inside the OpenSpace folder, directly by double-clicking on it. (Double-clicking on the `OpenSpace.app` may not work.)
+
+### _The instructions below are for the [earlier build]() which did not have dependencies bundled_.
+_Please first install homebrew by seeing the instructions at https://brew.sh/_
+
+_Then install the OpenSpace dependencies by going to the terminal and entering_
 ```
 brew install glm glew boost freeimage mpv vulkan-headers vulkan-loader brotli qt@6
 # We also need gdal 3.12.1, but the latest stable is > 3.13 so,
@@ -55,26 +62,25 @@ Keep in mind: Extracted historical formulae do not have pre-compiled
     gdal@3.12.1 will compile GDAL from source on your machine, which will take a
     few minutes.
 
-
 ```
 
 
-Please download and unzip the  zip file. Run the OpenSpace.app which is located in the bin folder inside the OpenSpace folder, directly by double-clicking on it. 
+_Please download and unzip the  zip file. Run the OpenSpace.app which is located in the bin folder inside the OpenSpace folder, directly by double-clicking on it. _
 
-You will then be asked to permit running this app from an unknown publisher - please see https://github.com/hn-88/OpenSpace-AppImage/wiki/How-to-run-unsigned-apps-on-Mac .
+_You will then be asked to permit running this app from an unknown publisher - please see https://github.com/hn-88/OpenSpace-AppImage/wiki/How-to-run-unsigned-apps-on-Mac ._
 
-It is likely that immediately after allowing OpenSpace to run, double-clicking the app file may still not allow it to run. In that case, run it for the first time using the terminal. You can also run using the terminal if you wish to see diagnostic terminal messages. To run from the terminal, change the directory with cd into the bin directory, and then run `OpenSpace.app/Contents/MacOS/OpenSpace` from the terminal. For example,
-```
-cd Downloads
-cd OpenSpace-minimal-daily-mac
-cd bin
-OpenSpace.app/Contents/MacOS/OpenSpace
-``` 
-It is possible that building (compiling) the app on your own computer may be required to allow the "double-click to run" functionality. It may be also possible that you can create a script which can run OpenSpace for you on double-clicking the script.
+_It is likely that immediately after allowing OpenSpace to run, double-clicking the app file may still not allow it to run. In that case, run it for the first time using the terminal. You can also run using the terminal if you wish to see diagnostic terminal messages. To run from the terminal, change the directory with cd into the bin directory, and then run `OpenSpace.app/Contents/MacOS/OpenSpace` from the terminal. For example,_
+_```_
+_cd Downloads_
+_cd OpenSpace-minimal-daily-mac_
+_cd bin_
+_OpenSpace.app/Contents/MacOS/OpenSpace_
+_``` _
+_It is possible that building (compiling) the app on your own computer may be required to allow the "double-click to run" functionality. It may be also possible that you can create a script which can run OpenSpace for you on double-clicking the script._
 
-An interactive script which allows you to build OpenSpace on your Mac is made available at https://github.com/hn-88/OpenSpace-AppImage/blob/main/MacOS-patches/download-patch-build-OpenSpace.sh
+_An interactive script which allows you to build OpenSpace on your Mac is made available at https://github.com/hn-88/OpenSpace-AppImage/blob/main/MacOS-patches/download-patch-build-OpenSpace.sh_
 
-Please note the points at https://github.com/hn-88/OpenSpace-single-precision/wiki/3.-Accuracy-loss-tests  .  
+_Please note the points at https://github.com/hn-88/OpenSpace-single-precision/wiki/3.-Accuracy-loss-tests  . _ 
 
 Please note all the issues at https://github.com/hn-88/OpenSpace-AppImage/issues?q=is%3Aissue%20state%3Aopen%20Mac
 
