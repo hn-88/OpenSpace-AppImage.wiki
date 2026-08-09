@@ -65,7 +65,7 @@ Keep in mind: Extracted historical formulae do not have pre-compiled
 ```
 
 
-_Please download and unzip the  zip file. Run the OpenSpace.app which is located in the bin folder inside the OpenSpace folder, directly by double-clicking on it. _
+_Please download and unzip the  zip file. Run the OpenSpace.app which is located in the bin folder inside the OpenSpace folder, directly by double-clicking on it._
 
 _You will then be asked to permit running this app from an unknown publisher - please see https://github.com/hn-88/OpenSpace-AppImage/wiki/How-to-run-unsigned-apps-on-Mac ._
 
