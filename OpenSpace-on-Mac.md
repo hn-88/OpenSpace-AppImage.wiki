@@ -10,7 +10,7 @@ Please download and unzip the [zip file](https://github.com/hn-88/OpenSpace-AppI
 
 Run the `Start-OpenSpace.command` which is located in the bin folder inside the OpenSpace folder, directly by double-clicking on it. (Double-clicking on the `OpenSpace.app` may not work.)
 
-### _The instructions below are for the [earlier build]() which did not have dependencies bundled_.
+### _The instructions below are for the [earlier build](https://github.com/hn-88/OpenSpace-AppImage/releases/download/daily-MacOS-app-single-precision/OpenSpace-minimal-daily-mac.zip) which did not have dependencies bundled_.
 _Please first install homebrew by seeing the instructions at https://brew.sh/_
 
 _Then install the OpenSpace dependencies by going to the terminal and entering_
