@@ -2,9 +2,9 @@
 
 > [!NOTE]
 > Builds from October 2026 onwards are based on vcpkg for dependencies and use the packaging file from the OpenSpace official repository. There are several changes from earlier builds. 
-
+>
 >(1) deb install on Ubuntu 24.04 requires the installation of GCC 15 with `sudo add-apt-repository ppa:ubuntu-toolchain-r/test` 
-
+>
 >(2) The binaries and other files are no longer installed in `/usr/lib/openspace` 
 
 There are separate OpenSpace 0.21.x .deb files for Ubuntu 22.04 LTS and distros based on that release, and for Ubuntu 24.04 LTS and distros based on that release. They are not interchangeable.
