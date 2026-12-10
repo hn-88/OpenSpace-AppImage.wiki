@@ -15,3 +15,4 @@ Double-click the dmg to install in usual Mac fashion by dragging and dropping al
 - The other directories are inside the app - `openspace.cfg`, `config`, `data`, `modules`, `shaders` folders etc are in `/Applications/OpenSpace.app/Contents/Resources/OpenSpace` folder, following the usual Mac convention.
 - Molecule module is not yet functional (v0.7.0.337)
 - CEF UI overlay is not implemented (v0.7.0.337), the web ui is auto-opened using Safari.
+- Renderable video plane and sphere examples work, even though a Libmpv API error is shown.
