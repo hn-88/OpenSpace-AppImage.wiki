@@ -1,5 +1,9 @@
 OpenSpace documentation is at https://docs.openspaceproject.com/
 
+## Please see the new unofficial Mac port documentation at https://github.com/hn-88/OpenSpace-AppImage/wiki/OpenSpace-unofficial-Mac-port-from-dpentecost
+
+### Older versions documentation below
+
 Running Windows and Linux builds of OpenSpace on Virtual Machines on MacOS - [some documentation is below](#running-openspace-on-vms-in-macos).
 
 Some Mac-specific documentation is below. Currently this repository offers "minimal zip file" downloads for Mac. Please note that OpenSpace and its dependencies will use quite a few GB of space. Just a bare minimum install may take up to 5 or 10 GB of space on your Macintosh HD main disk, and an additional 7 to 10 GB in the volume where you unzip the OpenSpace app if you use the default profile.
